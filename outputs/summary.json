@@ -1,0 +1,29 @@
+{
+  "messages": 10,
+  "topics": {
+    "Atendimento": 4,
+    "Redes": 3,
+    "Acesso": 1,
+    "Desempenho": 1,
+    "E-mail": 1,
+    "Impressão": 1,
+    "Segurança": 1
+  },
+  "keywords": {
+    "atendimento": 3,
+    "internet": 2,
+    "suporte": 2,
+    "abrir": 1,
+    "acesso": 1,
+    "acionou": 1,
+    "aplicativo": 1,
+    "apresentou": 1,
+    "bloqueado": 1,
+    "computador": 1,
+    "comunicacao": 1,
+    "conexao": 1,
+    "desktop": 1,
+    "elogiou": 1,
+    "erro": 1
+  }
+}

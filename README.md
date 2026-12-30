@@ -1,50 +1,25 @@
-# 📊 Análise de Sentenças com IA
+# Feedback de TI — análise de temas
 
-Este repositório atende ao desafio: criar um arquivo com sentenças, rodar uma análise simples e documentar o processo com prints e insights.
+**[Abrir demonstração pública](https://rodrigo-nunes-portfolio-ti.charmingpigeon128.chatgpt.site/feedback-ti/)** · [Vitrine do portfólio](https://rodrigo-nunes-portfolio-ti.charmingpigeon128.chatgpt.site/)
 
----
+O antigo exercício de análise de sentenças foi reformulado para apoiar a leitura de feedbacks de suporte técnico. É um classificador determinístico por palavras-chave: não usa LLM nem afirma prever sentimentos ou causalidade.
 
-## 🚀 Processo
+- Leitura de mensagens UTF-8, uma por linha.
+- Classificação multirrótulo em temas de redes, acesso, impressão, desempenho, e-mail, segurança e atendimento.
+- Frequências de temas e termos, exportação JSON/CSV e relatório HTML e Markdown.
+- Dados sintéticos, sem informações de clientes ou credenciais.
 
-1. Criei o arquivo `inputs/sentences.txt` com frases sobre clima, vendas de sorvete e comportamento de clientes.
-2. Rodei a análise usando o script `src/analyze.py`.
-3. A análise gerou automaticamente:
-   - `outputs/report.md` → relatório com resumo.
-   - `outputs/keywords.csv` → tabela com palavras mais frequentes.
-   - `outputs/keywords_bar.png` → gráfico de palavras.
+## Executar
 
----
-
-## 📸 Prints
-
-
-<img width="1527" height="854" alt="Captura de tela 2025-09-22 162837" src="https://github.com/user-attachments/assets/64b04111-d182-44b6-9181-e77c127127eb" />
-
----
-
-## 💡 Insights obtidos
-
-- O **clima** influencia diretamente as vendas (quente ↑, frio/chuva ↓).  
-- **Finais de semana** apresentam maior movimento que dias úteis.  
-- **Promoções** e o uso do **Instagram** ajudam a atrair clientes.  
-- A análise automatizada facilita enxergar padrões sem precisar ler todas as frases manualmente.  
-
----
-
-## 🔮 Possibilidades futuras
-
-- Ampliar o dataset para observar mais padrões.  
-- Criar dashboards interativos (BI) para acompanhamento contínuo.  
-- Conectar o modelo a dados reais de vendas.  
-
----
-
-## ✅ Como reproduzir localmente (opcional)
-
-Se quiser rodar a análise no seu computador:
+Python 3.10+ (biblioteca padrão).
 
 ```bash
-python -m venv .venv
-.venv\Scripts\activate
-pip install -r requirements.txt
-python src\analyze.py --input inputs\sentences.txt
+python src/analyze.py --input inputs/sentences.txt --outdir outputs
+python -m unittest discover -s tests -v
+```
+
+Abra `outputs/report.html` para ver o relatório. Os arquivos de exemplo são derivados das mensagens fictícias em `inputs/sentences.txt`.
+
+## Limitações
+
+A classificação usa vocabulário explícito e pode ignorar sinônimos, ironia e contexto. Uma mensagem pode contar em vários temas. Resultados servem de apoio à revisão humana.

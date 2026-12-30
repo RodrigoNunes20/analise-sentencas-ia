@@ -1,27 +1,15 @@
-# Relatório de Análise de Sentenças
+# Relatório de feedback de TI
 
-- Total de sentenças: **6**
-- Total de tokens (limpos): **40**
-## Top 10 palavras
+Mensagens analisadas: 10
 
-| palavra    |   frequencia |
-|:-----------|-------------:|
-| clientes   |            2 |
-| sabores    |            2 |
-| fez        |            1 |
-| sorveteria |            1 |
-| vendeu     |            1 |
-| muito      |            1 |
-| bem        |            1 |
-| preferiram |            1 |
-| cítricos   |            1 |
-| frios      |            1 |
+| Categoria | Menções |
+|---|---:|
+| Atendimento | 4 |
+| Redes | 3 |
+| Acesso | 1 |
+| Desempenho | 1 |
+| E-mail | 1 |
+| Impressão | 1 |
+| Segurança | 1 |
 
-
-![Top palavras](keywords_bar.png)
-
-## Observações rápidas
-
-- Clima influencia a demanda de sorvete (quente ↑, frio/chuva ↓).
-- Finais de semana têm mais movimento que dias úteis.
-- Instagram e promoções ajudam a atrair clientes.
+Uma mensagem pode pertencer a várias categorias. Contagem descritiva por palavras-chave, não causalidade ou análise de sentimento.
